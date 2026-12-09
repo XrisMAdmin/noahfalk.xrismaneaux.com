@@ -44,6 +44,10 @@ footer a{color:var(--acc);text-decoration:none}
 .roster{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .roster a{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--card);color:var(--fg);text-decoration:none;font-size:14px;font-weight:600;border:1px solid color-mix(in srgb,var(--muted) 25%,transparent)}
 .roster a:hover{border-color:var(--acc);color:var(--acc)}
+iframe.embed{width:100%;border:0;border-radius:20px;display:block;background:var(--card)}
+.vid{position:relative;aspect-ratio:16/9}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:20px}
+.soon{display:none}.novid .vid{display:none}.novid .soon{display:grid}
+.below{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
 @media (max-width:700px){.intro{grid-template-columns:1fr;text-align:center;justify-items:center;margin-top:-50px}.intro img{width:130px;height:130px}.btns{justify-content:center}.card{grid-template-columns:1fr;text-align:center}nav .brand{display:none}nav{justify-content:flex-end}}
 </style>
 </head>
@@ -62,12 +66,18 @@ footer a{color:var(--acc);text-decoration:none}
    </div>
   </div>
  </div>
- <section>
-  <h2>Music &amp; videos</h2>
-  <div class="card">
-   <div><strong>@NoahFalk.xrismaneaux</strong><p>New releases, visuals and live sessions land on the official YouTube channel first.</p></div>
-   <a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">Open channel</a>
-  </div>
+ <section id="videos">
+  <h2>Videos</h2>
+  <div class="vid"><iframe id="ytp" src="https://www.youtube.com/embed/videoseries?list=UUDNkV5dxTEoTmqNA-_Z0Nzw&enablejsapi=1" title="Latest videos from Noah Falk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  <div class="card soon"><div><strong>@NoahFalk.xrismaneaux</strong><p>New releases, visuals and live sessions land on the official YouTube channel first.</p></div><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">Open channel</a></div>
+  <div class="below"><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@NoahFalk.xrismaneaux/videos" target="_blank" rel="noopener">All videos on YouTube</a></div>
+  <script>window.onYouTubeIframeAPIReady=function(){new YT.Player('ytp',{events:{onError:function(){document.getElementById('videos').classList.add('novid')}}})};</script>
+  <script src="https://www.youtube.com/iframe_api" async></script>
+ </section>
+ <section id="follow">
+  <h2>Follow Noah Falk</h2>
+  <ul class="roster"><li><a href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">YouTube</a></li></ul>
+  <ul class="roster"><li><a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">Label on YouTube</a></li><li><a href="https://soundcloud.com/xris-maneaux-music" target="_blank" rel="noopener">Label on SoundCloud</a></li><li><a href="https://open.spotify.com/playlist/0s18DTIT9eOXMTXXSkc0Uw" target="_blank" rel="noopener">Label playlist on Spotify</a></li></ul>
  </section>
  <section>
   <h2>Xris Maneaux Music</h2>
@@ -75,7 +85,7 @@ footer a{color:var(--acc);text-decoration:none}
    <div><strong>Part of the Xris Maneaux Music family</strong><p>Noah Falk releases music with Xris Maneaux Music. Meet the rest of the label's artists below.</p></div>
    <a class="btn ghost" href="https://artists.xrismaneaux.com">Visit the label</a>
   </div>
-  <ul class="roster"><li><a href="https://chipmaneau.xrismaneaux.com">Chip Maneau</a></li><li><a href="https://amani.xrismaneaux.com">Am@ni</a></li><li><a href="https://ccp.xrismaneaux.com">CrispyChris</a></li><li><a href="https://laizy.xrismaneaux.com">Laizy</a></li><li><a href="https://www.youtube.com/@NovaArte.xrismaneaux" target="_blank" rel="noopener">Nova Arte</a></li><li><a href="https://naili.xrismaneaux.com">Naili</a></li></ul>
+  <ul class="roster"><li><a href="https://chipmaneau.xrismaneaux.com">Chip Maneau</a></li><li><a href="https://amani.xrismaneaux.com">Am@ni</a></li><li><a href="https://ccp.xrismaneaux.com">CrispyChris</a></li><li><a href="https://laizy.xrismaneaux.com">Laizy</a></li><li><a href="https://zxontv.xrismaneaux.com">ZXonTV</a></li><li><a href="https://cribbie.xrismaneaux.com">Cribbie</a></li><li><a href="https://www.youtube.com/@NovaArte.xrismaneaux" target="_blank" rel="noopener">Nova Arte</a></li><li><a href="https://naili.xrismaneaux.com">Naili</a></li></ul>
  </section>
 </main>
 <footer>© 2026 Noah Falk · <a href="https://artists.xrismaneaux.com">Xris Maneaux Music</a> · <a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">Label on YouTube</a> · <a href="https://www.xrismaneaux.com">Xris Maneaux</a></footer>
