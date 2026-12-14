@@ -44,6 +44,8 @@ footer a{color:var(--acc);text-decoration:none}
 .roster{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .roster a{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--card);color:var(--fg);text-decoration:none;font-size:14px;font-weight:600;border:1px solid color-mix(in srgb,var(--muted) 25%,transparent)}
 .roster a:hover{border-color:var(--acc);color:var(--acc)}
+a.oac{display:inline-flex;align-items:center;gap:6px;margin:4px 0 10px;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;color:var(--acc);text-decoration:none;border:1px solid color-mix(in srgb,var(--acc) 45%,transparent)}
+a.oac:hover{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 iframe.embed{width:100%;border:0;border-radius:20px;display:block;background:var(--card)}
 .vid{position:relative;aspect-ratio:16/9}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:20px}
 .soon{display:none}.novid .vid{display:none}.novid .soon{display:grid}
@@ -69,7 +71,7 @@ iframe.embed{width:100%;border:0;border-radius:20px;display:block;background:var
  <section id="videos">
   <h2>Videos</h2>
   <div class="vid"><iframe id="ytp" src="https://www.youtube.com/embed/videoseries?list=UUDNkV5dxTEoTmqNA-_Z0Nzw&enablejsapi=1" title="Latest videos from Noah Falk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
-  <div class="card soon"><div><strong>@NoahFalk.xrismaneaux</strong><p>New releases, visuals and live sessions land on the official YouTube channel first.</p></div><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">Open channel</a></div>
+  <div class="card soon"><div><strong>@NoahFalk.xrismaneaux</strong><p>New releases, visuals and live sessions land on the YouTube channel first.</p></div><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">Open channel</a></div>
   <div class="below"><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@NoahFalk.xrismaneaux/videos" target="_blank" rel="noopener">All videos on YouTube</a></div>
   <script>window.onYouTubeIframeAPIReady=function(){new YT.Player('ytp',{events:{onError:function(){document.getElementById('videos').classList.add('novid')}}})};</script>
   <script src="https://www.youtube.com/iframe_api" async></script>
