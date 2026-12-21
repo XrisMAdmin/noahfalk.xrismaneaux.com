@@ -3,93 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noah Falk — Official Site</title>
-<meta name="description" content="Noah Falk, an Xris Maneaux Music artist. Quiet songs for wide horizons.">
+<title>Nothing New, starring Noah Falk</title>
+<meta name="description" content="Bible stories, happening today. A short film series told by Noah Falk, with a new episode every other day.">
 <link rel="canonical" href="https://noahfalk.xrismaneaux.com/">
-<meta property="og:title" content="Noah Falk — Official Site">
-<meta property="og:description" content="Quiet songs for wide horizons.">
-<meta property="og:image" content="https://noahfalk.xrismaneaux.com/assets/banner.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nothing New, starring Noah Falk">
+<meta property="og:description" content="Bible stories, happening today. A new episode every other day.">
+<meta property="og:image" content="https://noahfalk.xrismaneaux.com/assets/share.jpg">
 <meta property="og:url" content="https://noahfalk.xrismaneaux.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/jpeg" href="assets/icon.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0c131c">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="preload" href="assets/fonts/BarlowCondensed-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--bg:#e9e4d8;--fg:#1f2a2e;--acc:#2f6f73;--muted:#5d6b6c;--card:#f6f2ea}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(assets/fonts/BarlowCondensed-SemiBold.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:500;font-display:swap;src:url(assets/fonts/BarlowCondensed-Medium.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(assets/fonts/Barlow-Medium.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(assets/fonts/Barlow-SemiBold.woff2) format("woff2")}
+:root{--night:#0c131c;--dusk:#1a2736;--line:#2b3b4d;--cream:#f0eadc;--mist:#a9b6c3;--lamp:#efb36a;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,sans-serif}
-a{color:inherit}
-nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;z-index:2}
-nav .brand{font-family:'Montserrat', sans-serif;font-size:22px;color:#fff;text-decoration:none;text-shadow:0 2px 12px rgba(0,0,0,.6);font-weight:800;text-transform:uppercase;letter-spacing:.02em}
-nav a.yt{font-size:14px;font-weight:600;color:#fff;text-decoration:none;padding:8px 16px;border:1px solid rgba(255,255,255,.5);border-radius:999px;background:rgba(0,0,0,.25);backdrop-filter:blur(6px)}
-.hero{position:relative;width:100%;aspect-ratio:16/9;max-height:92vh;overflow:hidden}
-.hero img{width:100%;height:100%;object-fit:cover;display:block}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(to bottom,transparent,var(--bg))}
-main{max-width:1040px;margin:0 auto;padding:0 6vw}
-.intro{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;margin:-60px 0 80px;position:relative;z-index:1}
-.intro img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid var(--acc);box-shadow:0 10px 40px rgba(0,0,0,.4)}
-h1{font-family:'Montserrat', sans-serif;font-size:clamp(40px,7vw,76px);line-height:1;color:var(--fg);font-weight:800;text-transform:uppercase;letter-spacing:.02em}
-.tag{font-size:20px;color:var(--muted);margin-top:12px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
-.btn.primary{background:var(--acc);color:var(--bg)}
-.btn.ghost{border:1px solid var(--acc);color:var(--acc)}
-section{margin-bottom:80px}
-h2{font-family:'Montserrat', sans-serif;font-size:32px;margin-bottom:20px;color:var(--acc)}
-.card{background:var(--card);border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
-.card p{color:var(--muted)}
-.card strong{color:var(--fg);display:block;font-size:20px;margin-bottom:4px}
-footer{border-top:1px solid color-mix(in srgb,var(--muted) 30%,transparent);padding:32px 6vw;text-align:center;color:var(--muted);font-size:14px}
-footer a{color:var(--acc);text-decoration:none}
-.roster{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.roster a{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--card);color:var(--fg);text-decoration:none;font-size:14px;font-weight:600;border:1px solid color-mix(in srgb,var(--muted) 25%,transparent)}
-.roster a:hover{border-color:var(--acc);color:var(--acc)}
-a.oac{display:inline-flex;align-items:center;gap:6px;margin:4px 0 10px;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;color:var(--acc);text-decoration:none;border:1px solid color-mix(in srgb,var(--acc) 45%,transparent)}
-a.oac:hover{background:color-mix(in srgb,var(--acc) 12%,transparent)}
-iframe.embed{width:100%;border:0;border-radius:20px;display:block;background:var(--card)}
-.vid{position:relative;aspect-ratio:16/9}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:20px}
-.soon{display:none}.novid .vid{display:none}.novid .soon{display:grid}
-.below{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
-@media (max-width:700px){.intro{grid-template-columns:1fr;text-align:center;justify-items:center;margin-top:-50px}.intro img{width:130px;height:130px}.btns{justify-content:center}.card{grid-template-columns:1fr;text-align:center}nav .brand{display:none}nav{justify-content:flex-end}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--cream);font:500 18px/1.6 Barlow,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1;text-wrap:balance}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+section{padding-block:clamp(64px,9vw,120px)}
+h2{font-size:clamp(40px,5vw,64px)}
+.lead{color:var(--mist);margin-top:12px;font-size:20px}
+
+.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero picture{position:absolute;inset:0;z-index:-2}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:72% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--night),transparent 28%),linear-gradient(to right,rgba(12,19,28,.72),transparent 60%)}
+.hero h1{font-size:clamp(76px,12.4vw,190px);line-height:.86;text-transform:uppercase;margin-left:-.045em}
+.hero h1 span{display:block}
+.star{font:500 clamp(22px,2.5vw,36px)/1.1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.17em;text-transform:uppercase;margin-top:22px}
+.pitch{font-size:clamp(19px,1.6vw,23px);margin-top:26px;max-width:26em;line-height:1.45;text-wrap:balance}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{font:600 18px/1 Barlow,system-ui,sans-serif;padding:17px 26px;border-radius:4px;text-decoration:none;border:1px solid var(--cream);cursor:pointer;background:transparent;color:var(--cream)}
+.btn:hover{background:rgba(240,234,220,.12)}
+.btn.main{background:var(--cream);color:var(--night)}
+.btn.main:hover{background:#fff}
+
+.idea{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:end}
+.idea blockquote{font:600 clamp(44px,6.2vw,88px)/.98 "Barlow Condensed","Arial Narrow",sans-serif;text-wrap:balance}
+.idea cite{display:block;font:500 18px/1.4 Barlow,system-ui,sans-serif;color:var(--mist);margin-top:20px}
+.idea p+p{margin-top:1em}
+
+.eps{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,5vw,72px);margin-top:48px}
+.ep{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:end}
+.frame{position:relative;aspect-ratio:9/16;background:var(--dusk);overflow:hidden;border-radius:4px}
+.frame img,.frame iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.play{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(to top,rgba(12,19,28,.75),transparent 45%);color:var(--cream);cursor:pointer;display:flex;align-items:flex-end;padding:20px;font:600 20px/1 Barlow,system-ui,sans-serif;gap:12px}
+.play::before{content:"";border-left:16px solid var(--cream);border-block:10px solid transparent}
+.play:hover{background:linear-gradient(to top,rgba(12,19,28,.4),transparent 45%)}
+.ep h3{font-size:clamp(38px,3.6vw,52px)}
+.ep p{margin-top:12px;font-size:17px;line-height:1.55}
+.ep .src{color:var(--mist);margin-top:8px}
+.ep .role{color:var(--mist)}
+.when{color:var(--lamp);font-weight:600}
+.state a{font-weight:600}
+
+#season{padding-top:0}
+.rows{list-style:none;margin-top:40px;border-top:1px solid var(--line)}
+.rows li{display:grid;grid-template-columns:44px minmax(0,1.7fr) minmax(0,1fr) 96px;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows .num{font:500 28px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--mist)}
+.rows h3{font-size:32px}
+.rows div p{margin-top:8px;max-width:36em}
+.rows .meta{font-size:17px;line-height:1.45}
+.rows .meta span{color:var(--mist)}
+.rows .when{text-align:right;white-space:nowrap}
+
+.noah{background:var(--dusk)}
+.noah .wrap{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.noah img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 62%;border-radius:4px}
+.noah p{margin-top:20px;max-width:34em}
+.noah h3{font-size:28px;margin-top:40px}
+.links{list-style:none;display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:14px}
+.links a{display:inline-block;padding:6px 0}
+
+footer{padding:56px 0 72px;color:var(--mist);font-size:16px}
+footer p{max-width:44em}
+footer .links{color:var(--cream)}
+
+@media (max-width:1020px){.eps{grid-template-columns:1fr}.ep{grid-template-columns:minmax(0,300px) minmax(0,1fr)}}
+@media (max-width:760px){
+  body{font-size:17px}
+  .wrap{width:calc(100% - 40px)}
+  .hero{align-items:flex-end;min-height:min(100svh,860px);padding-bottom:36px}
+  .hero picture img{object-position:69% 50%}
+  .hero::after{background:linear-gradient(to top,var(--night) 12%,rgba(12,19,28,.82) 42%,transparent 68%)}
+  .hero h1{font-size:clamp(72px,25vw,130px)}
+  .star{letter-spacing:.12em;margin-top:16px}.pitch{margin-top:16px}.btns{margin-top:22px}
+  .btn{flex:1 1 auto;text-align:center}
+  .idea,.noah .wrap{grid-template-columns:1fr;align-items:start}
+  .ep{grid-template-columns:1fr;gap:22px}
+  .rows li{grid-template-columns:32px minmax(0,1fr);gap:6px 12px}
+  .rows .meta,.rows .when{grid-column:2;text-align:left;margin-top:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><a class="brand" href="/">Noah Falk</a><a class="yt" href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">YouTube</a></nav>
-<header class="hero"><img src="assets/banner.jpg" alt="Noah Falk" fetchpriority="high"></header>
+<header class="hero">
+  <picture><source media="(max-width:900px)" srcset="assets/hero-1400.jpg"><img src="assets/hero-2400.jpg" alt="Noah Falk in a long navy coat beside a wet city street at dusk" fetchpriority="high"></picture>
+  <div class="wrap">
+    <h1><span>Nothing</span> <span>New</span></h1>
+    <p class="star">Starring Noah Falk</p>
+    <p class="pitch">Bible stories, happening today. A new episode every other day.</p>
+    <div class="btns">
+      <a class="btn main" id="cta" href="https://www.youtube.com/@NoahFalk.xrismaneaux?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      <a class="btn" href="#episodes">See the episodes</a>
+    </div>
+  </div>
+</header>
 <main>
- <div class="intro">
-  <img src="assets/profile.jpg" alt="Portrait of Noah Falk">
+<section class="wrap idea">
+  <blockquote>“There is nothing new under the sun.”<cite>Ecclesiastes 1:9</cite></blockquote>
   <div>
-   <h1>Noah Falk</h1>
-   <p class="tag">Quiet songs for wide horizons.</p>
-   <div class="btns">
-    <a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
-    <a class="btn ghost" href="https://www.youtube.com/@NoahFalk.xrismaneaux/videos" target="_blank" rel="noopener">Watch videos</a>
-   </div>
+    <p>The same names, the same choices and the same mistakes, now with phones, motorways and press conferences.</p>
+    <p>Each episode is one complete story of about ninety seconds. Noah Falk tells it, and he is always somewhere in it: behind the desk, at the wheel, by the door.</p>
   </div>
- </div>
- <section id="videos">
-  <h2>Videos</h2>
-  <div class="vid"><iframe id="ytp" src="https://www.youtube.com/embed/videoseries?list=UUDNkV5dxTEoTmqNA-_Z0Nzw&enablejsapi=1" title="Latest videos from Noah Falk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
-  <div class="card soon"><div><strong>@NoahFalk.xrismaneaux</strong><p>New releases, visuals and live sessions land on the YouTube channel first.</p></div><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">Open channel</a></div>
-  <div class="below"><a class="btn primary" href="https://www.youtube.com/@NoahFalk.xrismaneaux?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@NoahFalk.xrismaneaux/videos" target="_blank" rel="noopener">All videos on YouTube</a></div>
-  <script>window.onYouTubeIframeAPIReady=function(){new YT.Player('ytp',{events:{onError:function(){document.getElementById('videos').classList.add('novid')}}})};</script>
-  <script src="https://www.youtube.com/iframe_api" async></script>
- </section>
- <section id="follow">
-  <h2>Follow Noah Falk</h2>
-  <ul class="roster"><li><a href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">YouTube</a></li></ul>
-  <ul class="roster"><li><a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">Label on YouTube</a></li><li><a href="https://soundcloud.com/xris-maneaux-music" target="_blank" rel="noopener">Label on SoundCloud</a></li><li><a href="https://open.spotify.com/playlist/0s18DTIT9eOXMTXXSkc0Uw" target="_blank" rel="noopener">Label playlist on Spotify</a></li></ul>
- </section>
- <section>
-  <h2>Xris Maneaux Music</h2>
-  <div class="card">
-   <div><strong>Part of the Xris Maneaux Music family</strong><p>Noah Falk releases music with Xris Maneaux Music. Meet the rest of the label's artists below.</p></div>
-   <a class="btn ghost" href="https://artists.xrismaneaux.com">Visit the label</a>
+</section>
+<section class="wrap" id="episodes" style="padding-top:0">
+  <h2>Episodes</h2>
+  <div class="eps">
+<article class="ep" id="ep1" data-release="2026-12-24T18:00:00+01:00" data-yt="MRYiN7vkBiw" data-title="No Room">
+  <div class="frame"><img src="assets/ep01.jpg" alt="Noah as a night porter in a charcoal jacket behind a hotel desk with a green lamp" width="900" height="1600" loading="lazy"></div>
+  <div class="copy">
+    <h3>No Room</h3>
+    <p class="src">Episode 1, from Luke 2, Matthew 2</p>
+    <p>A government order sends everyone back to the town their family came from. Joseph and Mary reach Bethlehem in an old van, and every hotel is full. The baby is coming now. At the last hotel, the night porter says there is no room. That isn’t true.</p>
+    <p class="role">Noah is the night porter.</p>
+    <p class="state"><span class="when">Premieres Thu 24 Dec, 18:00 Amsterdam time</span></p>
   </div>
-  <ul class="roster"><li><a href="https://chipmaneau.xrismaneaux.com">Chip Maneau</a></li><li><a href="https://amani.xrismaneaux.com">Am@ni</a></li><li><a href="https://ccp.xrismaneaux.com">CrispyChris</a></li><li><a href="https://laizy.xrismaneaux.com">Laizy</a></li><li><a href="https://zxontv.xrismaneaux.com">ZXonTV</a></li><li><a href="https://cribbie.xrismaneaux.com">Cribbie</a></li><li><a href="https://www.youtube.com/@NovaArte.xrismaneaux" target="_blank" rel="noopener">Nova Arte</a></li><li><a href="https://naili.xrismaneaux.com">Naili</a></li></ul>
- </section>
+</article>
+<article class="ep" id="ep2" data-release="2026-12-26T18:00:00+01:00" data-yt="oCNaPfQa2V8" data-title="The Roof">
+  <div class="frame"><img src="assets/ep02.jpg" alt="Noah in a dark suit at the wheel of a state car, near a row of army tents" width="900" height="1600" loading="lazy"></div>
+  <div class="copy">
+    <h3>The Roof</h3>
+    <p class="src">Episode 2, from 2 Samuel 11-12</p>
+    <p>The army goes to war. President David stays home. From his roof terrace he sees Bathsheba, the wife of one of his own captains, and he sends the car. What did the driver know?</p>
+    <p class="role">Noah is the president’s driver.</p>
+    <p class="state"><span class="when">Premieres Sat 26 Dec, 18:00 Amsterdam time</span></p>
+  </div>
+</article>
+  </div>
+</section>
+<section class="wrap" id="season">
+<h2>Still to come</h2>
+<p class="lead">A new episode every other day.</p>
+<ol class="rows">
+<li data-release="2026-12-28T18:00:00+01:00">
+  <span class="num">3</span>
+  <div><h3>Keeper</h3><p>Two brothers pitch to the same investor. He picks Abel. Cain asks him to come for a drive.</p></div>
+  <p class="meta">Noah is the man at the car park barrier<br><span>Genesis 4</span></p>
+  <p class="when">Mon 28 Dec</p>
+</li>
+<li data-release="2026-12-30T18:00:00+01:00">
+  <span class="num">4</span>
+  <div><h3>The Vineyard</h3><p>President Ahab wants Naboth’s family land beside his residence. Jezebel arranges the witnesses.</p></div>
+  <p class="meta">Noah is the clerk who stamps the papers<br><span>1 Kings 21</span></p>
+  <p class="when">Wed 30 Dec</p>
+</li>
+<li data-release="2027-01-01T18:00:00+01:00">
+  <span class="num">5</span>
+  <div><h3>Half</h3><p>Two mothers, one baby, one family court. Judge Solomon makes an unthinkable offer.</p></div>
+  <p class="meta">Noah is the court usher<br><span>1 Kings 3</span></p>
+  <p class="when">Fri 1 Jan</p>
+</li>
+<li data-release="2027-01-03T18:00:00+01:00">
+  <span class="num">6</span>
+  <div><h3>The Coat</h3><p>Joseph posts his dreams in the family group chat. His brothers sell him at a truck stop.</p></div>
+  <p class="meta">Noah is a driver at the next pump<br><span>Genesis 37</span></p>
+  <p class="when">Sun 3 Jan</p>
+</li>
+<li data-release="2027-01-05T18:00:00+01:00">
+  <span class="num">7</span>
+  <div><h3>Seven Braids</h3><p>Undefeated fighter Samson tells Delilah his secret. She has already been paid for it.</p></div>
+  <p class="meta">Noah is the barber<br><span>Judges 16</span></p>
+  <p class="when">Tue 5 Jan</p>
+</li>
+<li data-release="2027-01-07T18:00:00+01:00">
+  <span class="num">8</span>
+  <div><h3>The Road Down</h3><p>A man lies beaten on the pavement. Everyone films and nobody stops, until the one they despise does.</p></div>
+  <p class="meta">Noah is the man on the ground<br><span>Luke 10</span></p>
+  <p class="when">Thu 7 Jan</p>
+</li>
+<li data-release="2027-01-09T18:00:00+01:00">
+  <span class="num">9</span>
+  <div><h3>The Decree</h3><p>Minister Haman signs an order against a whole people, not knowing the president’s wife Esther is one of them.</p></div>
+  <p class="meta">Noah is the aide who finally speaks<br><span>Esther 3-7</span></p>
+  <p class="when">Sat 9 Jan</p>
+</li>
+<li data-release="2027-01-11T18:00:00+01:00">
+  <span class="num">10</span>
+  <div><h3>Noah</h3><p>A man builds something enormous in a dry field while the whole internet laughs.</p></div>
+  <p class="meta">Noah is Noah<br><span>Genesis 6-8</span></p>
+  <p class="when">Mon 11 Jan</p>
+</li>
+</ol>
+</section>
+<section class="noah" id="noah">
+  <div class="wrap">
+    <img src="assets/noah.jpg" alt="Noah Falk in a navy coat on a stone terrace in the evening" width="900" height="1600" loading="lazy">
+    <div>
+      <h2>Noah Falk</h2>
+      <p>Noah narrates every episode and plays a part in it, usually someone with an ordinary job who was close enough to see what happened.</p>
+      <p>He is also a singer. His quiet songs for wide horizons come out with Xris Maneaux Music.</p>
+      <h3>Follow and listen</h3>
+      <ul class="links">
+        <li><a href="https://www.youtube.com/@NoahFalk.xrismaneaux" target="_blank" rel="noopener">Noah Falk on YouTube</a></li>
+        <li><a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">Label on YouTube</a></li>
+        <li><a href="https://soundcloud.com/xris-maneaux-music" target="_blank" rel="noopener">Label on SoundCloud</a></li>
+        <li><a href="https://open.spotify.com/playlist/0s18DTIT9eOXMTXXSkc0Uw" target="_blank" rel="noopener">Label playlist on Spotify</a></li>
+      </ul>
+      <h3>More artists on the label</h3>
+      <ul class="links">
+        <li><a href="https://chipmaneau.xrismaneaux.com">Chip Maneau</a></li><li><a href="https://amani.xrismaneaux.com">Am@ni</a></li><li><a href="https://ccp.xrismaneaux.com">CrispyChris</a></li><li><a href="https://laizy.xrismaneaux.com">Laizy</a></li><li><a href="https://zxontv.xrismaneaux.com">ZXonTV</a></li><li><a href="https://cribbie.xrismaneaux.com">Cribbie</a></li><li><a href="https://www.youtube.com/@NovaArte.xrismaneaux" target="_blank" rel="noopener">Nova Arte</a></li><li><a href="https://naili.xrismaneaux.com">Naili</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
 </main>
-<footer>© 2026 Noah Falk · <a href="https://artists.xrismaneaux.com">Xris Maneaux Music</a> · <a href="https://www.youtube.com/@XrisManeauxMusic" target="_blank" rel="noopener">Label on YouTube</a> · <a href="https://www.xrismaneaux.com">Xris Maneaux</a></footer>
+<footer class="wrap">
+  <p>This series is made with AI-generated video and voices. All leaders shown are fictional.</p>
+  <p>Presented by Xris Maneaux AI Films. © 2026 Xris Maneaux</p>
+  <ul class="links"><li><a href="https://www.xrismaneaux.com">Xris Maneaux</a></li><li><a href="https://artists.xrismaneaux.com">Xris Maneaux Music</a></li></ul>
+</footer>
+<script>
+(function(){
+  var now=Date.now(),latest=null;
+  document.querySelectorAll('.ep').forEach(function(ep){
+    if(now<Date.parse(ep.dataset.release))return;
+    latest=ep;
+    var id=ep.dataset.yt,title=ep.dataset.title,frame=ep.querySelector('.frame');
+    var b=document.createElement('button');
+    b.className='play';b.type='button';b.textContent='Play';b.setAttribute('aria-label','Play '+title);
+    b.onclick=function(){play(ep)};
+    frame.appendChild(b);
+    var a=document.createElement('a');
+    a.href='https://www.youtube.com/shorts/'+id;a.target='_blank';a.rel='noopener';a.textContent='Watch on YouTube';
+    ep.querySelector('.state').replaceChildren(a);
+  });
+  function play(ep){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+ep.dataset.yt+'?autoplay=1&playsinline=1&rel=0';
+    f.title=ep.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    ep.querySelector('.frame').replaceChildren(f);f.focus();
+  }
+  if(latest){
+    var c=document.getElementById('cta');
+    c.textContent='Watch '+latest.dataset.title;c.href='#'+latest.id;c.removeAttribute('target');
+    c.onclick=function(){if(latest.querySelector('.play'))play(latest)};
+  }
+  document.querySelectorAll('.rows li').forEach(function(li){
+    if(now>=Date.parse(li.dataset.release))li.querySelector('.when').textContent='Coming soon';
+  });
+})();
+</script>
 </body>
 </html>
